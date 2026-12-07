@@ -1,5 +1,17 @@
 # 🚀 kafka-learning-spring-boot
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset=".github/assets/banner-light.svg">
+    <img src=".github/assets/banner-dark.svg" width="100%" alt="Kafka Learning: dots travel from the deliverybody producer through the topic to the enduser consumer.">
+  </picture>
+</p>
+
+![Java](https://img.shields.io/badge/Java-17-232028?logo=openjdk&logoColor=19D3D3)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.1.3-232028?logo=springboot&logoColor=19D3D3)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-232028?logo=apachekafka&logoColor=FF9F43)
+
 Learning **Apache Kafka** fundamentals with **Spring Boot** — a producer (`deliverybody` service) and consumer (`enduser` service) exchanging live location update events, inspired by how apps like Zomato/Swiggy broadcast a delivery partner's location in real time.
 
 ---
@@ -162,5 +174,5 @@ Before wiring up Spring Boot, the same producer → consumer flow was tested wit
 
 ## 👤 Author
 
-**Shaik Nayeem Basha**
-🔗 [GitHub](https://github.com/Nayeemshaik29)
+**Shaik Nayeem Basha**, Associate Software Engineer.
+🔗 [GitHub](https://github.com/Nayeemshaik29) · [LinkedIn](https://www.linkedin.com/in/Nayeemshaik29)
